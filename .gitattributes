@@ -1,2 +1,15 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+from random import randint
+
+# випадкові числа в інтервалі (-100; 100)
+x = randint(-100, 100)
+y = randint(-100, 100)
+
+# сума і різниця
+suma = x + y
+riznytsya = x - y
+
+# виведення результатів
+print("x =", x)
+print("y =", y)
+print("Сума =", suma)
+print("Різниця =", riznytsya)
